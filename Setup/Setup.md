@@ -78,3 +78,17 @@ Run the copy-kube-config powershell script
 ```pwsh
 ./copy-kube-config.ps1
 ```
+
+## Open VSCode
+
+### Install dependencies
+Install Dev Containers extension to work with Development Containers in vscode
+![](https://raw.githubusercontent.com/wiki/TheScriptingGuy/little-spark/_resources/devcontainer-extension.png)
+
+### Open Command Palette and Build Dev Container
+
+![](https://raw.githubusercontent.com/wiki/TheScriptingGuy/little-spark/_resources/devcontainer-build.png)
+
+Wait until building is ready and validate dev container
+
+![](https://raw.githubusercontent.com/wiki/TheScriptingGuy/little-spark/_resources/validation-dev-container.png)
