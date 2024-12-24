@@ -1,6 +1,6 @@
 # Technical overview
 
-![](https://raw.githubusercontent.com/wiki/TheScriptingGuy/little-spark/_resources/Architecture/_resources\Architecture\technical-overview.drawio.png)
+![](https://raw.githubusercontent.com/wiki/TheScriptingGuy/little-spark/_resources/architecture/technical-overview.drawio.png)
 
 This Spark Docker Implementation works on Desktop machines running Docker Desktop Software which supports Kubernetes. All relevant services run in the Kubernetes cluster and are exposed to the desktop via a NGINX Ingress providing web url's which can be browsed or approached using REST.
 
