@@ -73,12 +73,6 @@ http://demo.localdev.me/lighter
 Lighter should be available:
 ![](https://raw.githubusercontent.com/wiki/TheScriptingGuy/little-spark/_resources/lighter-home.png)
 
-## Copy Kube Config from home directory
-Run the copy-kube-config powershell script
-```pwsh
-./copy-kube-config.ps1
-```
-
 ## Open VSCode
 
 ### Install dependencies
